@@ -143,7 +143,7 @@ class BICO(BaseEstimator, ClusterMixin, ClassNamePrefixFeaturesOutMixin):
     ) -> "BICO":
         if not hasattr(self, "bico_obj_"):
             raise NotFittedError(
-                "This BICO instance is not fitted yet. " "Call `fit` or `partial_fit`."
+                "This BICO instance is not fitted yet. Call `fit` or `partial_fit`."
             )
 
         c_coreset_weights = (ctypes.c_double * self.summary_size)()
